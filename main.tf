@@ -3,7 +3,7 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "example" {
-  bucket = "my-bucktghb-github009-demo44"
+  bucket = "my-bucktghb-github009-mayuresh5501"
 
   tags = {
     Environment = "Dev"
